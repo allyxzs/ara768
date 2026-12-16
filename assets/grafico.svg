@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420">
+<rect width="760" height="420" fill="#241a12"/>
+<text x="28" y="36" font-family="Georgia,serif" font-size="20" fill="#f2e3c2">ARA 768 — a rampa do canário busca 5.2.0 (demo)</text>
+<text x="28" y="58" font-family="Georgia,serif" font-size="13" fill="#c9b18a">decisão pausar em 10% · erro canário 1,80% × estável 0,90% · z=6,68</text>
+<rect x="48.0" y="302.1" width="98.7" height="27.9" fill="#7a6238" stroke="#17100a" stroke-width="2"/>
+<text x="97.3" y="294.1" font-family="monospace" font-size="14" fill="#f2e3c2" text-anchor="middle">1%</text>
+<rect x="154.7" y="294.5" width="98.7" height="35.5" fill="#7a6238" stroke="#17100a" stroke-width="2"/>
+<text x="204.0" y="286.5" font-family="monospace" font-size="14" fill="#f2e3c2" text-anchor="middle">5%</text>
+<rect x="261.3" y="285.0" width="98.7" height="45.0" fill="#e0a81f" stroke="#17100a" stroke-width="2"/>
+<text x="310.7" y="277.0" font-family="monospace" font-size="14" fill="#f2e3c2" text-anchor="middle">10%</text>
+<text x="310.7" y="255.0" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#e0a81f" text-anchor="middle">o canário está aqui</text>
+<rect x="368.0" y="256.5" width="98.7" height="73.5" fill="#5a4632" stroke="#17100a" stroke-width="2"/>
+<text x="417.3" y="248.5" font-family="monospace" font-size="14" fill="#f2e3c2" text-anchor="middle">25%</text>
+<rect x="474.7" y="209.0" width="98.7" height="121.0" fill="#5a4632" stroke="#17100a" stroke-width="2"/>
+<text x="524.0" y="201.0" font-family="monospace" font-size="14" fill="#f2e3c2" text-anchor="middle">50%</text>
+<rect x="581.3" y="114.0" width="98.7" height="216.0" fill="#5a4632" stroke="#17100a" stroke-width="2"/>
+<text x="630.7" y="106.0" font-family="monospace" font-size="14" fill="#f2e3c2" text-anchor="middle">100%</text>
+<rect x="468" y="76" width="264" height="104" fill="#3a2a1a" stroke="#17100a" stroke-width="2"/>
+<text x="484" y="100" font-family="Georgia,serif" font-size="13" fill="#f2e3c2">taxa de erro por coorte</text>
+<text x="484" y="129" font-family="monospace" font-size="12" fill="#c9b18a">canário</text>
+<rect x="548" y="116" width="150.0" height="16" fill="#e0a81f"/>
+<text x="704.0" y="129" font-family="monospace" font-size="12" fill="#f2e3c2">1,80%</text>
+<text x="484" y="159" font-family="monospace" font-size="12" fill="#c9b18a">estável</text>
+<rect x="548" y="146" width="75.0" height="16" fill="#8fae6b"/>
+<text x="629.0" y="159" font-family="monospace" font-size="12" fill="#f2e3c2">0,90%</text>
+<text x="28" y="392" font-family="Georgia,serif" font-size="12" fill="#c9b18a">degraus = etapas da rampa (% do tráfego) · gráfico determinístico gerado pelo ara768</text>
+</svg>

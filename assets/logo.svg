@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+  <rect width="160" height="160" rx="22" fill="#241a12"/>
+  <path d="M34 58 A46 40 0 0 1 126 58" fill="none" stroke="#c9a227" stroke-width="5"/>
+  <g stroke="#c9a227" stroke-width="4">
+    <line x1="34" y1="58" x2="34" y2="128"/>
+    <line x1="54" y1="34" x2="54" y2="128"/>
+    <line x1="80" y1="24" x2="80" y2="128"/>
+    <line x1="106" y1="34" x2="106" y2="128"/>
+    <line x1="126" y1="58" x2="126" y2="128"/>
+  </g>
+  <ellipse cx="76" cy="94" rx="30" ry="24" fill="#f2c41c" stroke="#a97c06" stroke-width="3"/>
+  <ellipse cx="66" cy="96" rx="17" ry="11" fill="#e0a81f" stroke="#a97c06" stroke-width="3"/>
+  <circle cx="102" cy="72" r="16" fill="#f2c41c" stroke="#a97c06" stroke-width="3"/>
+  <circle cx="107" cy="68" r="3.5" fill="#241a12"/>
+  <polygon points="117,70 134,75 117,80" fill="#e07b1f"/>
+  <polygon points="50,102 26,120 36,128 56,112" fill="#e0a81f" stroke="#a97c06" stroke-width="3"/>
+  <line x1="44" y1="118" x2="116" y2="118" stroke="#6b5236" stroke-width="6" stroke-linecap="round"/>
+  <rect x="28" y="128" width="104" height="12" rx="3" fill="#8a6d1a" stroke="#5e4a10" stroke-width="3"/>
+</svg>
